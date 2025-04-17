@@ -22,3 +22,10 @@ Welcome to the ComposeSurvey wiki!
 
 [회고]
 * 'as' 캐스팅은 가급적 사용하지 말자. Kotlin의 when smart-cast나 if(is ...)방식으로 분기해서 사용하자. 분리된 타입을 component에 넘기는 패턴을 사용!
+```
+as 가 위험한 이유
+문제	설명
+❌ 런타임 예외 발생 가능	타입이 실제로 다르면 ClassCastException 터짐
+❌ 가독성 떨어짐	불필요하게 코드가 장황해짐
+❌ Kotlin의 타입 안정성 무력화	smart-cast 사용하면 컴파일 타임 체크 가능하지만, as는 무조건 실행 후 판단
+```
