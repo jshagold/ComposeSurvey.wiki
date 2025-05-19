@@ -14,13 +14,13 @@ Welcome to the ComposeSurvey wiki!
 9. (추가) Flow 적용 / 설문결과 저장, 내보내기 / 테스트 작성 / MVI 구조로 전환 / UI 꾸미기
 
 
-## 1차 개발 완료 후 정리
+## 🟥1차 개발 완료 후 정리
 
 
 
 
 
-## 🟦 회고
+## 🟦회고
 * 'as' 캐스팅은 다른 사용방법이 있다면 남발하지 말자. Kotlin의 when smart-cast나 if(is ...)방식으로 분기해서 사용하자. 분리된 타입을 component에 넘기는 패턴을 사용!
 
 as 가 위험한 이유
