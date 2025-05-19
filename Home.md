@@ -79,3 +79,17 @@ Welcome to the ComposeSurvey wiki!
 - view: UI와 관련된 패키지 (navigation, screen, state, theme, components)
 - viewmodel: viewmodel 관련 패키지
 
+
+#### 🔸 core
+
+##### ✅ 모듈 구조
+```
+📦 core/
+├── constants
+├── exception
+├── result
+└── serialize
+```
+##### ✅ 구현 설명
+**core 모듈은 **
+
