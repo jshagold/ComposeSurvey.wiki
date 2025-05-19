@@ -52,7 +52,7 @@ Welcome to the ComposeSurvey wiki!
 
 ### 🔹 구현 내용
 
-#### 🔸 app
+#### 🔸 **app**
 
 ##### ✅ 모듈 구조
 ```
@@ -80,7 +80,7 @@ Welcome to the ComposeSurvey wiki!
 - viewmodel: viewmodel 관련 패키지
 
 
-#### 🔸 core
+#### 🔸 **core**
 
 ##### ✅ 모듈 구조
 ```
@@ -91,8 +91,57 @@ Welcome to the ComposeSurvey wiki!
 └── serialize
 ```
 ##### ✅ 구현 설명
-**core 모듈은 최소한의 범위로 유지하며, 불필요한 의존성 확장을 방지해야만 한다**
+**core 모듈은 최소한의 범위로 유지하며, 불필요한 의존성 확장을 방지해야만 한다**  
 - constants: 상수 관련 패키지
 - exception: 예외 관련 패키지
 - result: Result 패턴의 공통 반환 타입
 - serialize: 직렬화 관련 패키지
+
+#### 🔸 **data**
+
+##### ✅ 모듈 구조
+```
+📦 data/
+├── datasource
+├── di
+├── mapper
+├── model
+└── repository
+```
+##### ✅ 구현 설명
+- datasource: database, retrofit network 통신등의 데이터들을 취합/정리하는 interface와 구현체 패키지
+- di: hilt 의존성 역전 관리를 위한 패키지
+- mapper: domain Model을 data 레이어 Model로 변환하는 Mapper, database entity를 data 레이어 model로 변환하는 Mapper
+- model: data 레이어의 model 패키지
+- repository: domain 레이어의 repository interface 구현체
+
+#### 🔸 **database**
+
+##### ✅ 모듈 구조
+```
+📦 database/
+├── dao
+├── di
+└── model
+```
+##### ✅ 구현 설명
+**Android Room 을 사용한 로컬 DB 관련 모듈**  
+- dao: dao관리
+- di: hilt 의존성 역전 관리를 위한 패키지
+- model: Entity 관리
+
+
+#### 🔸 **domain**
+
+##### ✅ 모듈 구조
+```
+📦 domain/
+├── model
+├── repository
+└── usecase
+```
+##### ✅ 구현 설명
+**비즈니스 로직 domain 레이어**  
+- model: domain 레이어에서 사용하는 model
+- repository: 비즈니스 로직 repository interface 패키지
+- usecase: usecase 패키지 => 2차 개발 때 구현
