@@ -145,3 +145,13 @@ Welcome to the ComposeSurvey wiki!
 - model: domain 레이어에서 사용하는 model
 - repository: 비즈니스 로직 repository interface 패키지
 - usecase: usecase 패키지 => 2차 개발 때 구현
+
+## 🟨2차 개발 TODO
+
+1차 개발을 기본적인 동작과 패키지 구성 및 설계로 설정해서 우선 정리하고  
+추가적인 개발을 2차 개발로 진행하려고 한다.
+
+---
+
+### 🔹 추가적으로 진행할 개발
+- data paging
