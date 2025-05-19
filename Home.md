@@ -94,5 +94,5 @@ Welcome to the ComposeSurvey wiki!
 **core 모듈은 최소한의 범위로 유지하며, 불필요한 의존성 확장을 방지해야만 한다**
 - constants: 상수 관련 패키지
 - exception: 예외 관련 패키지
-- result: Result 패턴의 도메인 데이터 
+- result: Result 패턴의 공통 반환 타입
 - serialize: 직렬화 관련 패키지
