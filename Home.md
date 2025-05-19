@@ -1,6 +1,6 @@
 Welcome to the ComposeSurvey wiki!
 
-## 개발 일지
+# 개발 일지
 
 [프로젝트 개발 전 예상 단계]
 1. 요구사항 정리, 설문 JSON 구조 설계, 데이터 모델 정의
