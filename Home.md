@@ -16,6 +16,26 @@ Welcome to the ComposeSurvey wiki!
 
 ## 🟥1차 개발 완료 후 정리
 
+### * 기능 명세
+
+
+### * 모듈 구조
+```
+📦 modules/
+├── app
+├── core
+├── domain
+├── data
+└── database
+```
+
+| 모듈 | 역할 |
+|------|------|
+| **app** | UI 레이어 및 실제 앱 실행 모듈 |
+| **domain** | 비즈니스 로직 레이어 모듈. `UseCase`, `Repository` 인터페이스와 비즈니스 로직 정의 |
+| **data** | 외부 데이터 소스 (API, DB 등)에서 가져온 데이터를 가공/처리 하는 모듈. `domain`의 인터페이스 구현 포함 |
+| **database** | Android Room 기반 DB 모듈. DAO, Entity, Database 포함 |
+| **core** | 공통적으로 사용하는 constants, exception, result, serialize를 다루는 모듈 |
 
 
 
