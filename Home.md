@@ -87,7 +87,8 @@ core 모듈이 없다고 하면 exception이나 공통 constants들이 각 모�
 
 #### 🔸 app
 
-<!-- 여기에 app 모듈 내용 작성 예정 -->
+##### ✅ domain
+
 
 
 
