@@ -16,6 +16,9 @@ Welcome to the ComposeSurvey wiki!
 
 ## 🟥1차 개발 완료 후 정리
 
+우선 기본 구현하고자 했던 기본 '동작'에 대한 구현은 끝났다.  
+지금까지 진행했던 내용을 한번 정리하고 2차 개발에 들어가려고 한다.
+
 ### 🔹 기능 명세
 - JSON 파일로 정의된 설문지를 가져와서 DB에 저장
 - DB에 저장되어있는 설문지 리스트 보여주기
@@ -45,7 +48,7 @@ Welcome to the ComposeSurvey wiki!
 
 
 
-### 🔹 모듈 별 개발
+### 🔹 모듈 별 개발 고민
 
 ---
 
@@ -85,8 +88,13 @@ core 모듈이 없다고 하면 exception이나 공통 constants들이 각 모�
 
 ---
 
-#### 🔸 app
+#### 🔸 domain
 
-##### ✅ domain
+##### ✅ Usecase 구현에 대한 고민
+
+Usecase에 관해서 크게 두가지의 고민이 있었다.
+
+UseCase를 get/set 용도로 분리하여 GetFontSizeUseCase, SetFontSizeUseCase로 구성
+operator fun invoke()를 사용한 UseCase 호출 방식
 
 
