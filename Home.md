@@ -57,17 +57,25 @@ Welcome to the ComposeSurvey wiki!
 ##### ✅ 모듈 구조
 ```
 📦 app/
+├── app
+├── error
 ├── mapper
 ├── model
 ├── view/
-│   ├── app
 │   ├── components
-│   ├── error
+│   │   ├── chart
+│   │   ├── dialog
+│   │   └── extension
 │   ├── navigation
 │   ├── state
 │   └── theme
 └── viewmodel
 ```
 ##### ✅ 구현 설명
+- app: Application 클래스
+- error: UI 레이어에서 사용할 error 관련 코드
 - mapper: Domain Model을 UI 레이어 Model로 변환하는 Mapper
+- model: UI 레이어에서만 사용하는 Model
+- view: UI와 관련된 패키지 (navigation, screen, state, theme, components)
+- viewmodel: viewmodel 관련 패키지
 
