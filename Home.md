@@ -21,7 +21,7 @@ Welcome to the ComposeSurvey wiki!
 
 
 
-[회고]
+## 회고
 * 'as' 캐스팅은 다른 사용방법이 있다면 남발하지 말자. Kotlin의 when smart-cast나 if(is ...)방식으로 분기해서 사용하자. 분리된 타입을 component에 넘기는 패턴을 사용!
 
 as 가 위험한 이유
