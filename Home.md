@@ -19,12 +19,16 @@ Welcome to the ComposeSurvey wiki!
 우선 기본 구현하고자 했던 기본 '동작'에 대한 구현은 끝났다.  
 지금까지 진행했던 내용을 한번 정리하고 2차 개발에 들어가려고 한다.
 
+---
+
 ### 🔹 기능 명세
 - JSON 파일로 정의된 설문지를 가져와서 DB에 저장
 - DB에 저장되어있는 설문지 리스트 보여주기
 - 설문지 질문들을 화면에 그려주고 설문할 수 있어야함
 - 설문지 질문들의 답변을 DB에 저장
 - 설문지 별 답변 통계 화면 보여주기
+
+---
 
 ### 🔹 모듈 구조
 ```
@@ -44,8 +48,26 @@ Welcome to the ComposeSurvey wiki!
 | **database** | Android Room 기반 DB 모듈. DAO, Entity, Database 포함 |
 | **core** | 공통적으로 사용하는 constants, exception, result, serialize를 다루는 모듈 |
 
+---
 
 ### 🔹 구현 내용
 
+#### 🔸 app
 
+##### ✅ 모듈 구조
+```
+📦 app/
+├── mapper
+├── model
+├── view/
+│   ├── app
+│   ├── components
+│   ├── error
+│   ├── navigation
+│   ├── state
+│   └── theme
+└── viewmodel
+```
+##### ✅ 구현 설명
+- mapper: Domain Model을 UI 레이어 Model로 변환하는 Mapper
 
