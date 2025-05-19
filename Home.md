@@ -16,10 +16,10 @@ Welcome to the ComposeSurvey wiki!
 
 ## 🟥1차 개발 완료 후 정리
 
-### * 기능 명세
+### 🔹 기능 명세
+- Json 형식의
 
-
-### * 모듈 구조
+### 🔹 모듈 구조
 ```
 📦 modules/
 ├── app
