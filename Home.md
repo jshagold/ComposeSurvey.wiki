@@ -123,3 +123,4 @@ UseCase를 구현하기에 좋아 보여서 사용하려고 보니까 생긴 고
 **1차 개발에서는** repository의 interface와 클래스 역할을 먼저 잘 나누기로 했고,  
 **2차 개발에서** 잘 나눈 interface와 class를 기반으로 UseCase를 구현하기로 결정했다. (지연)
 
+
