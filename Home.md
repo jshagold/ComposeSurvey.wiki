@@ -148,10 +148,13 @@ Welcome to the ComposeSurvey wiki!
 
 ## 🟨2차 개발 TODO
 
+개발기간이 너무 끌리는것 같아서  
 1차 개발을 기본적인 동작과 패키지 구성 및 설계로 설정해서 우선 정리하고  
 추가적인 개발을 2차 개발로 진행하려고 한다.
 
 ---
 
-### 🔹 추가적으로 진행할 개발
+### 🔹 추가적으로 진행할 개발 내용
 - data paging
+- graph chart animation
+- usecase
