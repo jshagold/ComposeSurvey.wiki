@@ -41,6 +41,7 @@ Welcome to the ComposeSurvey wiki!
 | **database** | Android Room 기반 DB 모듈. DAO, Entity, Database 포함 |
 | **core** | 공통적으로 사용하는 constants, exception, result, serialize를 다루는 모듈 |
 
+![image](https://github.com/user-attachments/assets/2323b6a8-a96f-4b21-9bd6-d55a1b973b57)
 
 
 
