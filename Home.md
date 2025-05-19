@@ -158,3 +158,4 @@ Welcome to the ComposeSurvey wiki!
 - data paging
 - graph chart animation
 - usecase
+- UI Design 개선
