@@ -148,6 +148,12 @@ Welcome to the ComposeSurvey wiki!
 
 ## 🟨2차 개발 TODO
 
+
+### 🔹 진행된 개발 내용
+- Paging 라이브러리를 사용해서 data pagination을 구현
+
+---
+
 개발기간이 너무 끌리는것 같아서  
 1차 개발을 기본적인 동작과 패키지 구성 및 설계로 설정해서 우선 정리하고  
 추가적인 개발을 2차 개발로 진행하려고 한다.
@@ -155,6 +161,8 @@ Welcome to the ComposeSurvey wiki!
 ---
 
 ### 🔹 추가적으로 진행할 개발 내용
+- data paging 개발
+
 - data paging
 - graph chart animation
 - usecase
